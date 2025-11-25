@@ -1,92 +1,94 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>REPOSTRERIA</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repostería Isabel</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
 </head>
-
-
 <body>
-<nav class="navbar bg-body-tertiary">
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container">
-    <a class="navbar-brand" href="#">
-      <img src="logo.png" alt="Bootstrap" width="110" height="104">
+
+    <a class="navbar-brand mx-auto" href="#">
+      <img src="logo.png" alt="Logo" width="110" height="104">
     </a>
-  </div>
-</nav>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Repostreria Isabel</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Menu</a>
+          <a class="nav-link active" href="#">Menú</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="contactenos_formulario.html">contactenos</a>
+          <a class="nav-link" href="contactenos_formulario.html">Contáctenos</a>
         </li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Menu deplegable
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Categorías
           </a>
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="pasteles.html">Pasteles</a></li>
             <li><a class="dropdown-item" href="postres.html">Postres</a></li>
-            <li><hr class="dropdown-divider"></li>
           </ul>
         </li>
         <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Desativado</a>
+          <a class="nav-link disabled">Próximamente</a>
         </li>
       </ul>
+
       <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
+        <input class="form-control me-2" type="search" placeholder="Buscar">
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
       </form>
+
     </div>
   </div>
 </nav>
+<div class="container mt-4">
+  <div class="card-group">
 
-<div class="card-group">
-  <div class="card">
-    <img src="brownie .png" class="card-img-top" alt="...">
-    <div class="card-body">
-      <h5 class="card-title">brownie</h5>
-      <p class="card-text">un bizcocho de chocolate que contiene nueces y que se cuece al horno sobre una placa.</p>
+    <div class="card">
+      <img src="brownie .png" class="card-img-top" alt="Brownies">
+      <div class="card-body">
+        <h5 class="card-title">Brownie</h5>
+        <p class="card-text">Un bizcocho de chocolate con nueces, horneado sobre una placa.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-muted">Más información</small>
+      </div>
     </div>
-    <div class="card-footer">
-      <small class="text-body-secondary">Mas informacion</small>
+
+    <div class="card">
+      <img src="Galletas.png" class="card-img-top" alt="Galletas">
+      <div class="card-body">
+        <h5 class="card-title">Galletas de chocolate</h5>
+        <p class="card-text">Galletas cubiertas con chocolate o elaboradas con cacao en la mezcla.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-muted">Más información</small>
+      </div>
     </div>
-  </div>
-  <div class="card">
-    <img src="Galletas.png" class="card-img-top" alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Galletas de chocolate</h5>
-      <p class="card-text">galleta (llamada " cookie " en los EE. UU.) que está cubierta de chocolate o que se ha elaborado reemplazando parte de la harina con cacao en polvo.</p>
+
+    <div class="card">
+      <img src="torta_cumpleaños.png" class="card-img-top" alt="Torta de cumpleaños">
+      <div class="card-body">
+        <h5 class="card-title">Torta de Cumpleaños</h5>
+        <p class="card-text">Decoraciones personalizadas, diferentes estilos y sabores.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-muted">Más información</small>
+      </div>
     </div>
-    <div class="card-footer">
-      <small class="text-body-secondary">mas informacion</small>
-    </div>
-  </div>
-  <div class="card">
-    <img src="torta_cumpleaños.png" class="card-img-top" alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Torta de Cumpleaños</h5>
-      <p class="card-text">Torta para la celebración de un cumpleaños,decoraciones,diferentes estilos y sabores.</p>
-    </div>
-    <div class="card-footer">
-      <small class="text-body-secondary">mas informacion</small>
-    </div>
+
   </div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-
-    
 </body>
 </html>
